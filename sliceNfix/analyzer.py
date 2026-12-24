@@ -63,7 +63,7 @@ def analyze (path):
 
 
 if __name__ == '__main__':
-    path = 'examples/Buggy.py'
+    path = 'examples/buggytrial1.py'
     analyzer_dict, control = analyze(path) # returns a tuple
     for line, rw in sorted (analyzer_dict.items()):
         print(line, rw)
